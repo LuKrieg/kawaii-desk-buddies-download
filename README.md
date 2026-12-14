@@ -49,4 +49,29 @@ Sus ajustes viven en `%APPDATA%\kawaii-desk-buddies` por si también quieres bor
 
 ---
 
+## ✨ Cajita Kawaii Companion (Complemento en este fork)
+
+Este fork añade **`KawaiiDeskBuddiesCompanion.exe`** (código fuente en [`companion/`](companion/)), un complemento/overlay ligero en Windows (WPF / .NET Framework nativo, ~62 KB, sin instalaciones extra) que se acopla automáticamente junto a `KawaiiDeskBuddies.exe`:
+
+- **🎀 Cajita interactiva al lado derecho del personaje** (al otro lado del mouse): sigue a tu buddy automáticamente por la pantalla. Puedes arrastrarla para ajustar su posición exacta o cambiarla de lado desde el menú.
+- **🎨 Acceso rápido para personalizar**: abre el menú de ajustes de `KawaiiDeskBuddies.exe` directamente desde la cajita.
+- **🍓 Dar de comer**: elige entre **Fresa**, **Pastelito**, **Dango**, **Galletita** o **Cupcake**; el premio vuela hacia tu personaje con animación de mordidas, miguitas, brillo feliz, globito kawaii `(≧◡≦) ♡` y lluvia de corazones flotantes.
+- **🫧 Burbujero mágico en pantalla completa**: entrega un burbujero pastel a tu personaje y llena toda la pantalla de burbujas iridiscentes de varios colores pastel con formas de **círculos, estrellas y corazones** (sin bloquear tus clics ni tu trabajo).
+
+### Cómo usar el complemento
+
+1. Abre `KawaiiDeskBuddies.exe` como siempre.
+2. Abre **`KawaiiDeskBuddiesCompanion.exe`** con doble clic.
+3. Haz clic en la **cajita** junto a tu personaje (o usa su ícono en la bandeja del sistema junto al reloj).
+
+### Compilar desde el código fuente
+
+No necesitas instalar SDKs adicionales; usa el compilador integrado de Windows:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\companion\build.ps1
+```
+
+---
+
 <sub>Fan art hecho por gusto, sin fines de lucro. Momonga pertenece a Nagano / Chiikawa, Cinnamoroll a Sanrio y Maomao a The Apothecary Diaries (Natsu Hyūganatsu). No es un producto oficial.</sub>
